@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biometrik Health — Logo Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal:      #1A5951;
+      --teal-deep: #102E29;
+      --orange:    #C4703B;
+      --dark:      #0D1F1C;
+      --dark-2:    #142B28;
+      --off-white: #F8F7F4;
+      --warm-mid:  #E6E3DD;
+      --text:      #1A1A18;
+      --muted:     #6B7A77;
+      --white:     #FFFFFF;
+      --font-d:    'Syne', sans-serif;
+      --font-b:    'DM Sans', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; }
+    body {
+      font-family: var(--font-b);
+      background: var(--off-white);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── PAGE HEADER ─────────────────────────────────── */
+    .page-header {
+      background: var(--dark);
+      padding: 48px 64px 44px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .page-header-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+    .page-header h1 {
+      font-family: var(--font-d);
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .page-header p {
+      font-size: 15px;
+      color: rgba(255,255,255,0.45);
+      line-height: 1.6;
+    }
+
+    /* ── MAIN CONTENT ────────────────────────────────── */
+    .content { padding: 56px 64px; max-width: 1200px; }
+
+    /* ── LOGO SECTION ────────────────────────────────── */
+    .logo-section { margin-bottom: 72px; }
+    .logo-section-header { margin-bottom: 28px; }
+    .logo-section-label {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--orange);
+      background: rgba(196,112,59,0.1);
+      padding: 4px 10px;
+      margin-bottom: 8px;
+    }
+    .logo-section-title {
+      font-family: var(--font-d);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .logo-section-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* ── COMPARISON GRID ─────────────────────────────── */
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--warm-mid);
+      border: 1px solid var(--warm-mid);
+      margin-bottom: 32px;
+    }
+    .comparison-cell {
+      padding: 56px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .comparison-cell.light { background: var(--white); }
+    .comparison-cell.dark  { background: var(--dark); }
+
+    .cell-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .comparison-cell.dark .cell-label { color: rgba(255,255,255,0.28); }
+
+    .logo-display {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .logo-size-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .logo-size-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--warm-mid);
+    }
+    .comparison-cell.dark .logo-size-label { color: rgba(255,255,255,0.14); }
+
+    /* ── SVG SIZING ──────────────────────────────────── */
+    .svg-lg  svg { width: auto; height: 48px; }
+    .svg-md  svg { width: auto; height: 32px; }
+    .svg-sm  svg { width: auto; height: 20px; }
+
+    /* ── INLINE SVG BASE ─────────────────────────────── */
+    .logo-svg { display: block; }
+
+    /* ── COLOR PALETTE ───────────────────────────────── */
+    .palette-section { margin-bottom: 72px; }
+    .palette-section-title {
+      font-family: var(--font-d);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .palette-section-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    .palette-grid {
+      display: flex;
+      gap: 1px;
+      background: var(--warm-mid);
+      border: 1px solid var(--warm-mid);
+    }
+    .swatch {
+      flex: 1;
+      padding: 20px 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .swatch-dot { width: 32px; height: 32px; border-radius: 50%; }
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .swatch-hex {
+      font-size: 11px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .swatch { background: var(--white); }
+
+    /* ── USAGE NOTES ─────────────────────────────────── */
+    .notes {
+      padding: 28px 32px;
+      background: var(--white);
+      border: 1px solid var(--warm-mid);
+      border-left: 3px solid var(--teal);
+    }
+    .notes-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 14px;
+    }
+    .notes ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .notes li {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+      padding-left: 16px;
+      position: relative;
+    }
+    .notes li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--orange);
+    }
+
+    /* ── DIVIDER ─────────────────────────────────────── */
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: var(--warm-mid);
+      margin-bottom: 72px;
+    }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 768px) {
+      .page-header { padding: 36px 28px; }
+      .content { padding: 40px 28px; }
+      .comparison-grid { grid-template-columns: 1fr; }
+      .comparison-cell { padding: 40px 32px; }
+      .palette-grid { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGE HEADER
+════════════════════════════════════════════════════════════ -->
+<header class="page-header">
+  <p class="page-header-eyebrow">Brand Identity</p>
+  <h1>Logo Options</h1>
+  <p>Two directions — mark&thinsp;+&thinsp;wordmark vs. pure typographic. Both at three sizes on light and dark backgrounds.</p>
+</header>
+
+<main class="content">
+
+<!-- ═══════════════════════════════════════════════════════════
+     LOGO V1 — MARK + WORDMARK
+════════════════════════════════════════════════════════════ -->
+<section class="logo-section">
+  <div class="logo-section-header">
+    <span class="logo-section-label">Option 01</span>
+    <h2 class="logo-section-title">Mark + Wordmark</h2>
+    <p class="logo-section-desc">Ascending data bars in a teal square — represents commercial performance and measurement. Paired with Syne 800 wordmark.</p>
+  </div>
+
+  <div class="comparison-grid">
+
+    <!-- Light background -->
+    <div class="comparison-cell light">
+      <span class="cell-label">On light</span>
+      <div class="logo-display">
+
+        <div class="logo-size-row svg-lg">
+          <span class="logo-size-label">Large</span>
+          <!-- LOGO V1 — LIGHT, LARGE -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 52" class="logo-svg" aria-label="Biometrik Health">
+            <rect x="1" y="6" width="40" height="40" rx="3" fill="#1A5951"/>
+            <rect x="8"  y="32" width="7" height="12" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="17" y="24" width="7" height="20" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="27" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="8"  rx="1" fill="#C4703B"/>
+            <text x="54" y="27" font-family="'Syne', sans-serif" font-weight="800" font-size="19" fill="#0D1F1C" letter-spacing="0.6">BIOMETRIK</text>
+            <text x="55.5" y="43" font-family="'DM Sans', sans-serif" font-weight="300" font-size="9.5" fill="#1A5951" letter-spacing="4.8">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-md">
+          <span class="logo-size-label">Medium</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 52" class="logo-svg" aria-label="Biometrik Health">
+            <rect x="1" y="6" width="40" height="40" rx="3" fill="#1A5951"/>
+            <rect x="8"  y="32" width="7" height="12" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="17" y="24" width="7" height="20" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="27" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="8"  rx="1" fill="#C4703B"/>
+            <text x="54" y="27" font-family="'Syne', sans-serif" font-weight="800" font-size="19" fill="#0D1F1C" letter-spacing="0.6">BIOMETRIK</text>
+            <text x="55.5" y="43" font-family="'DM Sans', sans-serif" font-weight="300" font-size="9.5" fill="#1A5951" letter-spacing="4.8">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-sm">
+          <span class="logo-size-label">Small</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 52" class="logo-svg" aria-label="Biometrik Health">
+            <rect x="1" y="6" width="40" height="40" rx="3" fill="#1A5951"/>
+            <rect x="8"  y="32" width="7" height="12" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="17" y="24" width="7" height="20" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="27" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="8"  rx="1" fill="#C4703B"/>
+            <text x="54" y="27" font-family="'Syne', sans-serif" font-weight="800" font-size="19" fill="#0D1F1C" letter-spacing="0.6">BIOMETRIK</text>
+            <text x="55.5" y="43" font-family="'DM Sans', sans-serif" font-weight="300" font-size="9.5" fill="#1A5951" letter-spacing="4.8">HEALTH</text>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Dark background -->
+    <div class="comparison-cell dark">
+      <span class="cell-label">On dark</span>
+      <div class="logo-display">
+
+        <div class="logo-size-row svg-lg">
+          <span class="logo-size-label">Large</span>
+          <!-- LOGO V1 — DARK, wordmark white -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 52" class="logo-svg" aria-label="Biometrik Health">
+            <rect x="1" y="6" width="40" height="40" rx="3" fill="#1A5951"/>
+            <rect x="8"  y="32" width="7" height="12" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="17" y="24" width="7" height="20" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="27" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="8"  rx="1" fill="#C4703B"/>
+            <text x="54" y="27" font-family="'Syne', sans-serif" font-weight="800" font-size="19" fill="#FFFFFF" letter-spacing="0.6">BIOMETRIK</text>
+            <text x="55.5" y="43" font-family="'DM Sans', sans-serif" font-weight="300" font-size="9.5" fill="rgba(255,255,255,0.5)" letter-spacing="4.8">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-md">
+          <span class="logo-size-label">Medium</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 52" class="logo-svg" aria-label="Biometrik Health">
+            <rect x="1" y="6" width="40" height="40" rx="3" fill="#1A5951"/>
+            <rect x="8"  y="32" width="7" height="12" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="17" y="24" width="7" height="20" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="27" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="8"  rx="1" fill="#C4703B"/>
+            <text x="54" y="27" font-family="'Syne', sans-serif" font-weight="800" font-size="19" fill="#FFFFFF" letter-spacing="0.6">BIOMETRIK</text>
+            <text x="55.5" y="43" font-family="'DM Sans', sans-serif" font-weight="300" font-size="9.5" fill="rgba(255,255,255,0.5)" letter-spacing="4.8">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-sm">
+          <span class="logo-size-label">Small</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 52" class="logo-svg" aria-label="Biometrik Health">
+            <rect x="1" y="6" width="40" height="40" rx="3" fill="#1A5951"/>
+            <rect x="8"  y="32" width="7" height="12" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="17" y="24" width="7" height="20" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="27" rx="1" fill="white" fill-opacity="0.75"/>
+            <rect x="26" y="17" width="7" height="8"  rx="1" fill="#C4703B"/>
+            <text x="54" y="27" font-family="'Syne', sans-serif" font-weight="800" font-size="19" fill="#FFFFFF" letter-spacing="0.6">BIOMETRIK</text>
+            <text x="55.5" y="43" font-family="'DM Sans', sans-serif" font-weight="300" font-size="9.5" fill="rgba(255,255,255,0.5)" letter-spacing="4.8">HEALTH</text>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- end comparison-grid -->
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     LOGO V2 — TYPOGRAPHIC
+════════════════════════════════════════════════════════════ -->
+<section class="logo-section">
+  <div class="logo-section-header">
+    <span class="logo-section-label">Option 02</span>
+    <h2 class="logo-section-title">Typographic</h2>
+    <p class="logo-section-desc">BIO·METRIK split wordmark with an orange mid-dot and partial accent line beneath "BIO". Pure letterform — no icon. Works where the mark may be too small.</p>
+  </div>
+
+  <div class="comparison-grid">
+
+    <!-- Light background -->
+    <div class="comparison-cell light">
+      <span class="cell-label">On light</span>
+      <div class="logo-display">
+
+        <div class="logo-size-row svg-lg">
+          <span class="logo-size-label">Large</span>
+          <!-- LOGO V2 — LIGHT -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 54" class="logo-svg" aria-label="Biometrik Health">
+            <text x="0" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#0D1F1C">BIO</text>
+            <text x="55" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#C4703B">·</text>
+            <text x="70" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#0D1F1C">METRIK</text>
+            <rect x="0" y="35.5" width="52" height="2.5" rx="1.25" fill="#C4703B"/>
+            <text x="1" y="50" font-family="'DM Sans', sans-serif" font-weight="300" font-size="10" fill="#1A5951" letter-spacing="5.5">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-md">
+          <span class="logo-size-label">Medium</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 54" class="logo-svg" aria-label="Biometrik Health">
+            <text x="0" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#0D1F1C">BIO</text>
+            <text x="55" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#C4703B">·</text>
+            <text x="70" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#0D1F1C">METRIK</text>
+            <rect x="0" y="35.5" width="52" height="2.5" rx="1.25" fill="#C4703B"/>
+            <text x="1" y="50" font-family="'DM Sans', sans-serif" font-weight="300" font-size="10" fill="#1A5951" letter-spacing="5.5">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-sm">
+          <span class="logo-size-label">Small</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 54" class="logo-svg" aria-label="Biometrik Health">
+            <text x="0" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#0D1F1C">BIO</text>
+            <text x="55" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#C4703B">·</text>
+            <text x="70" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#0D1F1C">METRIK</text>
+            <rect x="0" y="35.5" width="52" height="2.5" rx="1.25" fill="#C4703B"/>
+            <text x="1" y="50" font-family="'DM Sans', sans-serif" font-weight="300" font-size="10" fill="#1A5951" letter-spacing="5.5">HEALTH</text>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Dark background -->
+    <div class="comparison-cell dark">
+      <span class="cell-label">On dark</span>
+      <div class="logo-display">
+
+        <div class="logo-size-row svg-lg">
+          <span class="logo-size-label">Large</span>
+          <!-- LOGO V2 — DARK, white text -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 54" class="logo-svg" aria-label="Biometrik Health">
+            <text x="0" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#FFFFFF">BIO</text>
+            <text x="55" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#C4703B">·</text>
+            <text x="70" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#FFFFFF">METRIK</text>
+            <rect x="0" y="35.5" width="52" height="2.5" rx="1.25" fill="#C4703B"/>
+            <text x="1" y="50" font-family="'DM Sans', sans-serif" font-weight="300" font-size="10" fill="rgba(255,255,255,0.45)" letter-spacing="5.5">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-md">
+          <span class="logo-size-label">Medium</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 54" class="logo-svg" aria-label="Biometrik Health">
+            <text x="0" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#FFFFFF">BIO</text>
+            <text x="55" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#C4703B">·</text>
+            <text x="70" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#FFFFFF">METRIK</text>
+            <rect x="0" y="35.5" width="52" height="2.5" rx="1.25" fill="#C4703B"/>
+            <text x="1" y="50" font-family="'DM Sans', sans-serif" font-weight="300" font-size="10" fill="rgba(255,255,255,0.45)" letter-spacing="5.5">HEALTH</text>
+          </svg>
+        </div>
+
+        <div class="logo-size-row svg-sm">
+          <span class="logo-size-label">Small</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 54" class="logo-svg" aria-label="Biometrik Health">
+            <text x="0" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#FFFFFF">BIO</text>
+            <text x="55" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#C4703B">·</text>
+            <text x="70" y="31" font-family="'Syne', sans-serif" font-weight="800" font-size="27" fill="#FFFFFF">METRIK</text>
+            <rect x="0" y="35.5" width="52" height="2.5" rx="1.25" fill="#C4703B"/>
+            <text x="1" y="50" font-family="'DM Sans', sans-serif" font-weight="300" font-size="10" fill="rgba(255,255,255,0.45)" letter-spacing="5.5">HEALTH</text>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- end comparison-grid -->
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     COLOUR PALETTE
+════════════════════════════════════════════════════════════ -->
+<section class="palette-section">
+  <h2 class="palette-section-title">Brand Colours</h2>
+  <p class="palette-section-desc">All logo colours match the website design system.</p>
+  <div class="palette-grid">
+    <div class="swatch">
+      <div class="swatch-dot" style="background:#1A5951;"></div>
+      <div class="swatch-name">Teal</div>
+      <div class="swatch-hex">#1A5951</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-dot" style="background:#C4703B;"></div>
+      <div class="swatch-name">Orange</div>
+      <div class="swatch-hex">#C4703B</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-dot" style="background:#0D1F1C; outline: 1px solid #E6E3DD;"></div>
+      <div class="swatch-name">Dark</div>
+      <div class="swatch-hex">#0D1F1C</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-dot" style="background:#F8F7F4; outline: 1px solid #E6E3DD;"></div>
+      <div class="swatch-name">Off-white</div>
+      <div class="swatch-hex">#F8F7F4</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-dot" style="background:#6B7A77;"></div>
+      <div class="swatch-name">Muted</div>
+      <div class="swatch-hex">#6B7A77</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     USAGE NOTES
+════════════════════════════════════════════════════════════ -->
+<div class="notes">
+  <p class="notes-title">Usage notes</p>
+  <ul>
+    <li>V1 (mark + wordmark) — primary choice for most applications: website header, email signatures, presentations, print</li>
+    <li>V2 (typographic) — secondary choice for inline contexts, co-branding, or where the icon reduces legibility at small sizes</li>
+    <li>Use the dark-text version on white or off-white (#F8F7F4) backgrounds</li>
+    <li>Use the white-text version on teal (#1A5951) or dark (#0D1F1C) backgrounds</li>
+    <li>Minimum logo width: 120px (V1), 100px (V2) — smaller than this, drop "HEALTH" submark</li>
+    <li>Do not alter the orange dot colour — it is the primary brand accent and must remain #C4703B</li>
+  </ul>
+</div>
+
+</main>
+</body>
+</html>

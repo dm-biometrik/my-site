@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 54" width="248" height="54" fill="none" role="img" aria-label="Biometrik Health">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Syne:wght@800&amp;family=DM+Sans:wght@300;400&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- ── PRIMARY WORDMARK: BIO · METRIK ── -->
+  <!-- "BIO" in dark -->
+  <text
+    x="0" y="31"
+    font-family="'Syne', 'Arial Black', sans-serif"
+    font-weight="800"
+    font-size="27"
+    fill="#0D1F1C">BIO</text>
+
+  <!-- Orange mid-dot separator -->
+  <text
+    x="55" y="31"
+    font-family="'Syne', 'Arial Black', sans-serif"
+    font-weight="800"
+    font-size="27"
+    fill="#C4703B">·</text>
+
+  <!-- "METRIK" in dark -->
+  <text
+    x="70" y="31"
+    font-family="'Syne', 'Arial Black', sans-serif"
+    font-weight="800"
+    font-size="27"
+    fill="#0D1F1C">METRIK</text>
+
+  <!-- ── THIN ORANGE ACCENT LINE ── -->
+  <!-- Sits below "BIO" — partial underline as brand marker -->
+  <rect x="0" y="35.5" width="52" height="2.5" rx="1.25" fill="#C4703B"/>
+
+  <!-- ── SECONDARY: HEALTH ── -->
+  <text
+    x="1" y="50"
+    font-family="'DM Sans', Arial, sans-serif"
+    font-weight="300"
+    font-size="10"
+    fill="#1A5951"
+    letter-spacing="5.5">HEALTH</text>
+</svg>

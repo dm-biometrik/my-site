@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biometrik Health — Pharma Commercial Excellence</title>
+  <meta name="description" content="Go-to-market, launch excellence, and commercial strategy for MNC pharma in Australia — backed by proprietary hospital and patient datasets. 3–8 week engagements, ROI before the project closes.">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Self-hosted fonts (no CDN dependency) -->
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Open Graph / LinkedIn preview -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Biometrik Health — Pharma Commercial Excellence">
+  <meta property="og:description" content="Go-to-market, launch excellence, and commercial strategy for MNC pharma in Australia — backed by proprietary hospital and patient datasets. 3–8 week engagements, ROI before the project closes.">
+  <meta property="og:url"         content="https://biometrik.health">
+  <meta property="og:site_name"   content="Biometrik Health">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Biometrik Health — Pharma Commercial Excellence">
+  <meta name="twitter:description" content="Go-to-market, launch excellence, and commercial strategy for MNC pharma in Australia — backed by proprietary hospital and patient datasets.">
+  <!-- og:image — add once a hosted image is available: -->
+  <!-- <meta property="og:image" content="https://biometrik.health/og-image.png"> -->
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAV
+════════════════════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <a href="#home" class="nav-logo-link" aria-label="Biometrik Health — home">
+    <svg class="nav-logo-svg" viewBox="0 0 268 52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <!-- Mark: teal square, ascending bars -->
+      <rect class="nav-logo-mark" x="1" y="6" width="40" height="40" rx="3"/>
+      <rect x="8"  y="32" width="7" height="12" rx="1" fill="white" fill-opacity="0.72"/>
+      <rect x="17" y="24" width="7" height="20" rx="1" fill="white" fill-opacity="0.72"/>
+      <rect x="26" y="17" width="7" height="27" rx="1" fill="white" fill-opacity="0.72"/>
+      <rect x="26" y="17" width="7" height="8"  rx="1" fill="#C4703B"/>
+      <!-- Wordmark -->
+      <text x="54" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="18.5" fill="white" letter-spacing="0.8">BIOMETRIK</text>
+      <text x="55" y="43" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="9.5" fill="rgba(255,255,255,0.48)" letter-spacing="4.6">HEALTH</text>
+    </svg>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#contact" class="btn btn-primary-sm">Book a call</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about"      onclick="closeMobile()">About</a>
+  <a href="#services"   onclick="closeMobile()">Services</a>
+  <a href="#results"    onclick="closeMobile()">Results</a>
+  <a href="#contact"    onclick="closeMobile()">Contact</a>
+  <a href="#contact" class="btn btn-primary" onclick="closeMobile()">Book a call</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-deco" aria-hidden="true">
+    <div class="hero-ring"></div>
+
+    <!-- Data network visualization — nodes represent data assets, HCPs, market connections -->
+    <div class="hero-viz-wrap">
+      <svg class="hero-viz" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg" fill="none">
+
+        <!-- Pulse animations on orange highlight nodes -->
+        <circle cx="300" cy="88" r="10" stroke="#C4703B" stroke-opacity="0">
+          <animate attributeName="r" values="8;24;8" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.35;0;0.35" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="452" cy="238" r="10" stroke="#C4703B" stroke-opacity="0">
+          <animate attributeName="r" values="8;22;8" dur="4s" begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.3;0;0.3" dur="4s" begin="1.4s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="398" cy="370" r="8" stroke="#C4703B" stroke-opacity="0">
+          <animate attributeName="r" values="6;18;6" dur="3.6s" begin="0.8s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.25;0;0.25" dur="3.6s" begin="0.8s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Secondary edges (very faint) -->
+        <g stroke="white" stroke-opacity="0.06" stroke-width="1">
+          <line x1="100" y1="128" x2="88" y2="272"/>
+          <line x1="198" y1="98" x2="300" y2="88"/>
+          <line x1="80" y1="352" x2="130" y2="402"/>
+          <line x1="130" y1="402" x2="278" y2="432"/>
+          <line x1="478" y1="168" x2="452" y2="238"/>
+        </g>
+
+        <!-- Primary edges -->
+        <g stroke="white" stroke-opacity="0.13" stroke-width="1.2">
+          <line x1="260" y1="260" x2="160" y2="190"/>
+          <line x1="260" y1="260" x2="372" y2="174"/>
+          <line x1="260" y1="260" x2="178" y2="332"/>
+          <line x1="260" y1="260" x2="362" y2="328"/>
+          <line x1="160" y1="190" x2="100" y2="128"/>
+          <line x1="160" y1="190" x2="88" y2="272"/>
+          <line x1="160" y1="190" x2="198" y2="98"/>
+          <line x1="372" y1="174" x2="300" y2="88"/>
+          <line x1="372" y1="174" x2="442" y2="128"/>
+          <line x1="372" y1="174" x2="452" y2="238"/>
+          <line x1="178" y1="332" x2="130" y2="402"/>
+          <line x1="178" y1="332" x2="80" y2="352"/>
+          <line x1="362" y1="328" x2="398" y2="370"/>
+          <line x1="362" y1="328" x2="278" y2="432"/>
+          <line x1="362" y1="328" x2="452" y2="238"/>
+          <line x1="442" y1="128" x2="478" y2="168"/>
+          <line x1="398" y1="370" x2="278" y2="432"/>
+        </g>
+
+        <!-- Peripheral nodes -->
+        <circle cx="100" cy="128" r="3.5" fill="white" fill-opacity="0.18"/>
+        <circle cx="88"  cy="272" r="3.5" fill="white" fill-opacity="0.18"/>
+        <circle cx="198" cy="98"  r="3"   fill="white" fill-opacity="0.15"/>
+        <circle cx="442" cy="128" r="3.5" fill="white" fill-opacity="0.18"/>
+        <circle cx="478" cy="168" r="3"   fill="white" fill-opacity="0.12"/>
+        <circle cx="278" cy="432" r="4"   fill="white" fill-opacity="0.18"/>
+        <circle cx="130" cy="402" r="3"   fill="white" fill-opacity="0.15"/>
+        <circle cx="80"  cy="352" r="3"   fill="white" fill-opacity="0.12"/>
+
+        <!-- Hub nodes -->
+        <circle cx="160" cy="190" r="6"   fill="white" fill-opacity="0.25"/>
+        <circle cx="372" cy="174" r="6"   fill="white" fill-opacity="0.25"/>
+        <circle cx="178" cy="332" r="5"   fill="white" fill-opacity="0.2"/>
+        <circle cx="362" cy="328" r="5"   fill="white" fill-opacity="0.2"/>
+
+        <!-- Central hub -->
+        <circle cx="260" cy="260" r="10"  fill="white" fill-opacity="0.12"/>
+        <circle cx="260" cy="260" r="6"   fill="white" fill-opacity="0.3"/>
+        <circle cx="260" cy="260" r="3"   fill="white" fill-opacity="0.55"/>
+
+        <!-- Highlighted orange nodes (key data assets / insights) -->
+        <circle cx="300" cy="88"  r="5.5" fill="#C4703B" fill-opacity="0.82"/>
+        <circle cx="300" cy="88"  r="2.5" fill="white"   fill-opacity="0.7"/>
+        <circle cx="452" cy="238" r="6.5" fill="#C4703B" fill-opacity="0.78"/>
+        <circle cx="452" cy="238" r="3"   fill="white"   fill-opacity="0.65"/>
+        <circle cx="398" cy="370" r="5"   fill="#C4703B" fill-opacity="0.72"/>
+        <circle cx="398" cy="370" r="2.5" fill="white"   fill-opacity="0.6"/>
+
+      </svg>
+    </div>
+  </div>
+  <div class="hero-content container">
+    <p class="hero-eyebrow">Pharma Commercial Consulting &mdash; Australia</p>
+    <h1 class="hero-h1">
+      <span class="h1-dim">Twenty years inside pharma.</span>
+      Now we solve your commercial problems faster.
+    </h1>
+    <p class="hero-sub">Go-to-market, launch excellence, and commercial strategy for MNC pharma &mdash; backed by proprietary hospital and patient datasets. 3&ndash;8 week engagements. ROI before the project closes.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Book a call</a>
+      <div class="hero-stat">
+        <div class="hero-stat-bar"></div>
+        <div class="hero-stat-text">
+          <strong>30%</strong>
+          improvement in territory targeting &mdash; top-5 pharma client
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════════════════════ -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-left">
+        <p class="eyebrow reveal">Who we are</p>
+        <h2 class="section-h2 reveal d1">I've sat where you're sitting.<br>That's the difference.</h2>
+        <div class="about-body reveal d2">
+          <p>I spent 20 years running pharma commercial functions before I started Biometrik Health &mdash; omnichannel programs, SFE redesigns, AI tool deployments for field teams, the GSK Oncology integration into Novartis across Asia. I've managed the P&amp;L, reported to the C-suite, and owned the outcomes when things went wrong.</p>
+          <p>I didn't build a consulting firm to give clients frameworks. I built it to give them the answer &mdash; faster, and with evidence behind it that most firms don't have access to.</p>
+          <p>The structural advantage I bring: <strong>proprietary data.</strong> My hospital datasets and patient longitudinal data are built in Australia, maintained by me, and referenced in every engagement. When I tell you what's happening in your therapeutic area, I'm reading from primary data &mdash; not a licensed feed your competitors are also subscribed to.</p>
+          <p>I'm based in Australia. I work exclusively with pharma. I keep my client list small by design.</p>
+          <p class="about-linkedin"><a href="https://au.linkedin.com/in/devmadeka" target="_blank" rel="noopener noreferrer" class="about-linkedin-link">LinkedIn profile &rarr;</a></p>
+        </div>
+      </div>
+
+      <div class="about-stats reveal d3">
+        <div class="stat-card">
+          <div class="stat-card-value">20+</div>
+          <div class="stat-card-label">Years executing pharma commercial functions across Asia-Pacific</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-value">3–8</div>
+          <div class="stat-card-label">Week engagements. ROI lands before the final deliverable.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-value">30%</div>
+          <div class="stat-card-label">Territory targeting improvement &mdash; top-5 pharma client</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-value">AU</div>
+          <div class="stat-card-label">Australia-only focus. Depth over breadth. We know this market.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════════════════════ -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="services-header">
+      <p class="eyebrow reveal">What we do</p>
+      <h2 class="section-h2 reveal d1">Every recommendation is evidence-based.<br>Every engagement delivers before it closes.</h2>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card reveal d1">
+        <!-- Icon: compass / launch target -->
+        <svg class="service-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="18" cy="18" r="13" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.35"/>
+          <circle cx="18" cy="18" r="7"  stroke="currentColor" stroke-width="1.5" stroke-opacity="0.55"/>
+          <line x1="18" y1="2"  x2="18" y2="8"  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.4"/>
+          <line x1="18" y1="28" x2="18" y2="34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.4"/>
+          <line x1="2"  y1="18" x2="8"  y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.4"/>
+          <line x1="28" y1="18" x2="34" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.4"/>
+          <circle cx="18" cy="18" r="2.5" fill="currentColor"/>
+        </svg>
+        <p class="service-num">01</p>
+        <h3 class="service-title">Go-to-market &amp; Launch Excellence</h3>
+        <p class="service-desc">GTM strategy built from the Australian market backwards &mdash; payer landscape, HCP access dynamics, prescriber targeting, channel sequencing. Tight timelines and measurable milestones. I've launched across branded, generic, and OTC in emerging and mature markets. We know what breaks before it breaks.</p>
+        <p class="service-outcome">A launch plan calibrated to Australian market dynamics, not a global template applied locally.</p>
+      </div>
+
+      <div class="service-card reveal d2">
+        <!-- Icon: omnichannel nodes / HCP network -->
+        <svg class="service-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="8"  cy="18" r="5" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="28" cy="10" r="5" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="28" cy="26" r="5" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="13" y1="16" x2="23" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="13" y1="20" x2="23" y2="24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <p class="service-num">02</p>
+        <h3 class="service-title">Commercial Excellence</h3>
+        <p class="service-desc">Omnichannel that actually works. Sales force deployment that reflects how HCPs engage today, not 2018. Customer access redesign built around post-COVID realities. We've run these functions at scale &mdash; we know where the model breaks and what genuinely improves it.</p>
+        <p class="service-outcome">A commercial model rebuilt around current HCP engagement patterns, with implementation that sticks.</p>
+      </div>
+
+      <div class="service-card reveal d3">
+        <!-- Icon: trend line chart -->
+        <svg class="service-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polyline points="4,28 10,22 16,25 23,14 30,9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="4"  cy="28" r="2" fill="currentColor" fill-opacity="0.5"/>
+          <circle cx="10" cy="22" r="2" fill="currentColor" fill-opacity="0.5"/>
+          <circle cx="16" cy="25" r="2" fill="currentColor" fill-opacity="0.5"/>
+          <circle cx="23" cy="14" r="2" fill="currentColor" fill-opacity="0.5"/>
+          <circle cx="30" cy="9"  r="2.5" fill="currentColor"/>
+          <line x1="4" y1="32" x2="32" y2="32" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.25" stroke-linecap="round"/>
+        </svg>
+        <p class="service-num">03</p>
+        <h3 class="service-title">Insights, Analytics &amp; Market Research</h3>
+        <p class="service-desc">Most pharma analytics produce reports, not decisions. We structure our work to close that gap &mdash; prescriber-level territory analytics, longitudinal patient pathway analysis, competitive intelligence that flows directly into commercial action.</p>
+        <p class="service-outcome">Analytics that inform decisions immediately &mdash; not a research output that sits in a folder.</p>
+      </div>
+
+      <div class="service-card featured reveal d4">
+        <!-- Icon: stacked data layers / proprietary database -->
+        <svg class="service-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <ellipse cx="18" cy="10" rx="12" ry="4.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M6 10 L6 18 Q6 22.5 18 22.5 Q30 22.5 30 18 L30 10" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M6 14 Q6 18.5 18 18.5 Q30 18.5 30 14" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.5"/>
+          <path d="M6 18 L6 26 Q6 30.5 18 30.5 Q30 30.5 30 26 L30 18" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M6 22 Q6 26.5 18 26.5 Q30 26.5 30 22" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.5"/>
+        </svg>
+        <span class="service-badge">Proprietary Asset</span>
+        <h3 class="service-title">Hospital &amp; Patient Longitudinal Data</h3>
+        <p class="service-desc">We hold Australian hospital datasets and patient longitudinal data &mdash; built by us, not licensed and relabelled. Real treatment pathways, prescribing patterns, and patient journeys. When we make a recommendation, we can show you the primary data behind it that your competitors don't have access to either.</p>
+        <p class="service-outcome">Primary Australian data that no competitor, and no other consultancy, can replicate.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════════════════════════ -->
+<section class="section testimonials" id="results">
+  <div class="container">
+    <p class="eyebrow reveal">Results</p>
+    <h2 class="section-h2 reveal d1">Evidence, not anecdote.</h2>
+
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal d1">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-body">
+          <span class="testimonial-placeholder-tag">Placeholder</span><br>
+          Replace with a client testimonial &mdash; outcome-specific, peer-register voice. What changed, what was delivered, how fast. Commercial director or equivalent.
+        </p>
+        <div class="testimonial-author">
+          <p class="testimonial-name">Commercial Director</p>
+          <p class="testimonial-role">Top-5 Global Pharma, Australia</p>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal d2">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-body">
+          <span class="testimonial-placeholder-tag">Placeholder</span><br>
+          Second testimonial &mdash; different service line or therapeutic area. Short, specific, outcome-focused. Peer-to-peer register.
+        </p>
+        <div class="testimonial-author">
+          <p class="testimonial-name">Head of Marketing</p>
+          <p class="testimonial-role">MNC Pharma Australia</p>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal d3">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-body">
+          <span class="testimonial-placeholder-tag">Placeholder</span><br>
+          Third testimonial &mdash; can be anonymous if needed. Speed of delivery or quality of data/insight angle.
+        </p>
+        <div class="testimonial-author">
+          <p class="testimonial-name">Head of Market Access</p>
+          <p class="testimonial-role">MNC Pharma Australia</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="proof-bar reveal">
+      <div class="proof-item">
+        <div class="proof-value">30%</div>
+        <div class="proof-label">territory targeting improvement, top-5 pharma client</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-value">3–8</div>
+        <div class="proof-label">week typical engagement, ROI while the project runs</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-value">20+</div>
+        <div class="proof-label">years executing these functions in pharma</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-value">AU</div>
+        <div class="proof-label">Australia-only focus, proprietary data assets</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CTA BAND
+════════════════════════════════════════════════════════════ -->
+<section class="section cta-band">
+  <div class="container">
+    <p class="eyebrow reveal">Work with us</p>
+    <h2 class="section-h2 reveal d1">If you're still reading,<br>we should probably talk.</h2>
+    <p class="cta-sub reveal d2">No pitch deck. No obligation. Tell us the problem &mdash; we'll tell you honestly whether we're the right fit and what an engagement would look like.</p>
+    <div class="cta-actions reveal d3">
+      <a href="#contact" class="btn btn-primary">Book a call</a>
+      <div class="cta-sep" aria-hidden="true"></div>
+      <div class="cta-email-group">
+        <p class="cta-email-label">Or reach out directly</p>
+        <a href="mailto:dev@bio.com">dev@bio.com</a>
+        <a href="mailto:prab@bio.com">prab@bio.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════════════════════ -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-left">
+        <p class="eyebrow reveal">Get in touch</p>
+        <h2 class="section-h2 reveal d1">Let's talk about your commercial priorities.</h2>
+        <p class="contact-desc reveal d2">We work with a small number of clients at any one time. If you're considering an engagement, the earlier we speak, the better.</p>
+        <div class="contact-info reveal d3">
+          <div class="contact-info-row">
+            <span class="contact-info-label">Email</span>
+            <span class="contact-info-value">
+              <a href="mailto:dev@bio.com">dev@bio.com</a><br>
+              <a href="mailto:prab@bio.com">prab@bio.com</a>
+            </span>
+          </div>
+          <div class="contact-info-row">
+            <span class="contact-info-label">Location</span>
+            <span class="contact-info-value">Australia</span>
+          </div>
+          <div class="contact-info-row">
+            <span class="contact-info-label">Response</span>
+            <span class="contact-info-value">Same business day</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="name">Name</label>
+              <input class="form-input" type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="company">Company</label>
+              <input class="form-input" type="text" id="company" name="company" placeholder="Pharma company">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">What are you working on?</label>
+            <textarea class="form-textarea" id="message" name="message" placeholder="Briefly describe your commercial challenge or what you're trying to achieve..." required></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary" id="form-btn">Send message</button>
+          </div>
+          <div class="form-success" id="form-success">
+            Message received. We'll be in touch within one business day.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">Biometrik<span class="footer-dot">.</span>Health &mdash; Australia</span>
+    <div class="footer-links">
+      <a href="mailto:dev@bio.com">dev@bio.com</a>
+      <a href="mailto:prab@bio.com">prab@bio.com</a>
+    </div>
+    <span class="footer-copy">&copy; 2026 Biometrik Health</span>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CHAT WIDGET
+════════════════════════════════════════════════════════════ -->
+<div id="chat-widget">
+
+  <!-- Collapsed toggle button -->
+  <button id="chat-toggle" aria-label="Open chat assistant">
+    <svg id="chat-toggle-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="currentColor"/>
+    </svg>
+    <svg id="chat-toggle-close" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
+      <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span id="chat-toggle-label">Ask me anything</span>
+  </button>
+
+  <!-- Chat panel -->
+  <div id="chat-panel" aria-hidden="true" aria-label="Chat with Biometrik AI">
+
+    <div id="chat-header">
+      <div id="chat-header-info">
+        <div id="chat-avatar">BH</div>
+        <div>
+          <div id="chat-name">Biometrik AI</div>
+          <div id="chat-status">Ask about our services</div>
+        </div>
+      </div>
+      <button id="chat-close" aria-label="Close chat">&times;</button>
+    </div>
+
+    <div id="chat-messages" role="log" aria-live="polite">
+      <div class="chat-msg bot">
+        <div class="chat-bubble">Hi. Ask me anything about Biometrik Health's services, experience, or approach.</div>
+      </div>
+    </div>
+
+    <div id="chat-typing" aria-label="Typing" hidden>
+      <span class="typing-dot"></span>
+      <span class="typing-dot"></span>
+      <span class="typing-dot"></span>
+    </div>
+
+    <div id="chat-input-area">
+      <input
+        type="text"
+        id="chat-input"
+        placeholder="Type a question..."
+        autocomplete="off"
+        aria-label="Your message"
+      >
+      <button id="chat-send" aria-label="Send message">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SCRIPTS
+════════════════════════════════════════════════════════════ -->
+<script>
+  // ── Nav: transparent → solid on scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 56);
+  }, { passive: true });
+
+  // ── Hamburger menu
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+
+  function closeMobile() {
+    mobileMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // ── Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver(
+    entries => entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    }),
+    { threshold: 0.08, rootMargin: '0px 0px -36px 0px' }
+  );
+  revealEls.forEach(el => io.observe(el));
+
+  // ── Contact form (demo handler — connect to Formspree or your backend)
+  document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('form-btn');
+    const success = document.getElementById('form-success');
+    btn.disabled = true;
+    btn.textContent = 'Sent';
+    success.style.display = 'block';
+  });
+
+  // ── Chat widget ──────────────────────────────────────────────
+  (function () {
+    const toggle     = document.getElementById('chat-toggle');
+    const panel      = document.getElementById('chat-panel');
+    const closeBtn   = document.getElementById('chat-close');
+    const messages   = document.getElementById('chat-messages');
+    const typing     = document.getElementById('chat-typing');
+    const input      = document.getElementById('chat-input');
+    const sendBtn    = document.getElementById('chat-send');
+    const iconOpen   = document.getElementById('chat-toggle-icon');
+    const iconClose  = document.getElementById('chat-toggle-close');
+    const label      = document.getElementById('chat-toggle-label');
+    const statusEl   = document.getElementById('chat-status');
+
+    let isOpen    = false;
+    let isWaiting = false;
+    let mode      = 'qa';    // 'qa' | 'intake'
+    let history   = [];
+
+    function openChat() {
+      isOpen = true;
+      panel.classList.add('open');
+      panel.setAttribute('aria-hidden', 'false');
+      iconOpen.style.display  = 'none';
+      iconClose.style.display = 'block';
+      label.textContent = 'Close';
+      // focus input after transition
+      setTimeout(() => input.focus(), 260);
+    }
+
+    function closeChat() {
+      isOpen = false;
+      panel.classList.remove('open');
+      panel.setAttribute('aria-hidden', 'true');
+      iconOpen.style.display  = 'block';
+      iconClose.style.display = 'none';
+      label.textContent = 'Ask me anything';
+    }
+
+    toggle.addEventListener('click', () => isOpen ? closeChat() : openChat());
+    closeBtn.addEventListener('click', closeChat);
+
+    function appendMessage(role, text) {
+      const row    = document.createElement('div');
+      row.className = 'chat-msg ' + role;
+      const bubble = document.createElement('div');
+      bubble.className = 'chat-bubble';
+      bubble.textContent = text;
+      row.appendChild(bubble);
+      messages.appendChild(row);
+      messages.scrollTop = messages.scrollHeight;
+    }
+
+    function setIntakeMode() {
+      mode = 'intake';
+      if (statusEl) statusEl.textContent = 'Understanding your needs';
+      input.placeholder = 'Tell me more...';
+    }
+
+    async function submitIntake() {
+      // POST full conversation + signal intake completion to generate-proposal
+      try {
+        await fetch('/api/generate-proposal', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ conversation: history })
+        });
+      } catch (err) {
+        console.error('generate-proposal error:', err);
+      }
+    }
+
+    async function sendMessage() {
+      const text = input.value.trim();
+      if (!text || isWaiting) return;
+
+      input.value = '';
+      isWaiting = true;
+      input.disabled   = true;
+      sendBtn.disabled = true;
+
+      appendMessage('user', text);
+      history.push({ role: 'user', content: text });
+
+      typing.hidden = false;
+      messages.scrollTop = messages.scrollHeight;
+
+      let intakeComplete = false;
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: history, mode })
+        });
+
+        const data = await res.json();
+        const reply = data.reply || data.error || 'Something went wrong. Reach out at dev@bio.com.';
+
+        history.push({ role: 'assistant', content: reply });
+        typing.hidden = true;
+        appendMessage('bot', reply);
+
+        // Handle mode transitions
+        if (data.mode === 'intake' && mode !== 'intake') {
+          setIntakeMode();
+        }
+
+        // Intake complete — trigger proposal generation
+        if (data.intakeComplete) {
+          intakeComplete = true;
+          if (statusEl) statusEl.textContent = 'Preparing your proposal...';
+          submitIntake();
+        }
+      } catch (err) {
+        typing.hidden = true;
+        appendMessage('bot', 'Connection error. Please reach out at dev@bio.com.');
+      }
+
+      isWaiting = false;
+      if (!intakeComplete) {
+        input.disabled   = false;
+        sendBtn.disabled = false;
+        input.focus();
+      }
+    }
+
+    sendBtn.addEventListener('click', sendMessage);
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendMessage();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>

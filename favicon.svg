@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Teal background square -->
+  <rect x="1" y="1" width="30" height="30" rx="3" fill="#1A5951"/>
+  <!-- Bar 1 (left, shortest) -->
+  <rect x="5"  y="21" width="6" height="9"  rx="1" fill="white" fill-opacity="0.75"/>
+  <!-- Bar 2 (centre) -->
+  <rect x="13" y="15" width="6" height="15" rx="1" fill="white" fill-opacity="0.75"/>
+  <!-- Bar 3 (right, tallest) — white body -->
+  <rect x="21" y="10" width="6" height="20" rx="1" fill="white" fill-opacity="0.75"/>
+  <!-- Bar 3 orange cap -->
+  <rect x="21" y="10" width="6" height="7"  rx="1" fill="#C4703B"/>
+</svg>
